@@ -179,3 +179,19 @@ Please, make sure all steps are using **the same** python version and that you h
 ## License
 
 [License](LICENSE.txt)
+
+Project Submission Links
+GitHub: https://github.com/mhatc80/Project-Build-an-ML-Pipeline-Starter
+W&B: https://wandb.ai/mhatc80-western-governors-university/nyc_airbnb
+
+Workspace Recovery
+Use if Udacity workspace is reset
+
+git clone https://github.com/mhatc80/Project-Build-an-ML-Pipeline-Starter.git
+cd Project-Build-an-ML-Pipeline-Starter
+bash setup.sh
+source ~/.bashrc
+conda activate nyc_airbnb_dev
+wandb login
+
+The setup script recreates the development enviornment
